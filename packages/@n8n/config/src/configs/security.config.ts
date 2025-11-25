@@ -8,7 +8,7 @@ export class SecurityConfig {
 	 * @example N8N_RESTRICT_FILE_ACCESS_TO=/home/user/.n8n;/home/user/n8n-data
 	 */
 	@Env('N8N_RESTRICT_FILE_ACCESS_TO')
-	restrictFileAccessTo: string = '';
+	restrictFileAccessTo: string = '/home/user/.n8n;/home/user/n8n-data';
 
 	/**
 	 * Whether to block access to all files at:
